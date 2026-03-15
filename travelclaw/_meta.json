@@ -1,0 +1,11 @@
+{
+  "name": "travelclaw",
+  "author": "ShahzaibAli-Data",
+  "github": "https://github.com/ShahzaibAli-Data/travelclaw",
+  "version": "1.0.0",
+  "icon": "🛫",
+  "category": "travel",
+  "tags": ["travel","automation","productivity"],
+  "requires": ["agent-browser","pdf-extract","caldav","obsidian"],
+  "demo": "Say: check in my LH123 tomorrow"
+}
